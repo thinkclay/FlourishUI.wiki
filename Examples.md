@@ -1,5 +1,11 @@
 Quick, one-liners:
 
 ```swift
-Modal(title: "Success", body: "You successfully displayed a modal window!", status: .success).show()
+let modal = Modal(
+  title: "Success", 
+  body: "You successfully displayed a modal window!", 
+  status: .success
+)
+
+modal.show()
 ```
